@@ -1,0 +1,353 @@
+
+/* UMUMIY SOZLAMALAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #eaf3f1;
+    color: #193447;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header, main, footer {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+header h3 {
+    color: #193447;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #536875;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #168b8b;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 65px 0;
+}
+
+.home-text {
+    width: 55%;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.home-text p {
+    color: #657781;
+    margin-bottom: 25px;
+}
+
+.home-image {
+    width: 40%;
+}
+
+.home-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border: 2px solid #193447;
+    border-radius: 8px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #198b8b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #126d70;
+}
+
+.btn-light {
+    background-color: transparent;
+    color: #193447;
+    border: 1px solid #198b8b;
+}
+
+/* SECTION */
+section {
+    padding: 40px 0;
+    border-top: 1px solid #c7d7d3;
+}
+
+section h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.about-content > div {
+    width: 60%;
+}
+
+.about-info {
+    width: 35%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SKILLS */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.skills-list span {
+    background-color: white;
+    border: 1px solid #cbd9d5;
+    border-radius: 20px;
+    padding: 7px 18px;
+    font-size: 14px;
+}
+
+.skill-items {
+    padding-left: 25px;
+    color: #536875;
+}
+
+/* PROJECTS */
+.project-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #193447;
+    border-radius: 8px;
+    padding: 20px;
+    width: 33.33%;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.card h3 {
+    font-size: 19px;
+}
+
+.card p {
+    color: #657781;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #198b8b;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* SCHEDULE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border: 1px solid #c7d7d3;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #198b8b;
+    color: white;
+}
+
+tr:hover {
+    background-color: #e1f1ed;
+}
+
+#schedule ol {
+    padding-left: 25px;
+}
+
+/* MEDIA */
+#media audio {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#media video {
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#media iframe {
+    border: none;
+    border-radius: 8px;
+}
+
+/* CONTACT */
+form {
+    max-width: 550px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #c7d7d3;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 1px solid #198b8b;
+}
+
+form button {
+    background-color: #198b8b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #126d70;
+}
+
+/* FOOTER */
+footer {
+    border-top: 1px solid #c7d7d3;
+    padding: 30px 0;
+    margin-top: 20px;
+    color: #657781;
+    font-size: 13px;
+}
+
+footer a {
+    color: #198b8b;
+    text-decoration: none;
+}
+
+/* TELEFON UCHUN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        flex-direction: column;
+    }
+
+    .home-text,
+    .home-image {
+        width: 100%;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-content > div,
+    .about-info {
+        width: 100%;
+    }
+
+    .project-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+
+/* FAOL MENYU (ko'p sahifali sayt uchun) */
+nav a.active {
+    color: #168b8b;
+    font-weight: bold;
+}
