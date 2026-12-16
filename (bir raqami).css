@@ -1,0 +1,139 @@
+
+/* UMUMIY SOZLAMALAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f4f0;
+    color: #203b4b;
+    padding: 40px 5%;
+}
+
+/* LOYIHALAR BO'LIMI */
+#projects {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+#projects h2 {
+    font-size: 28px;
+    margin-bottom: 28px;
+}
+
+/* CARDLAR JOYLASHUVI */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* CARD DIZAYNI */
+.card {
+    background-color: white;
+    border: 1px solid #344b55;
+    border-radius: 11px;
+    padding: 22px;
+    min-height: 160px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 16px;
+}
+
+.card p {
+    font-size: 15px;
+    color: #68777d;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card a {
+    text-decoration: none;
+    color: #208d89;
+    font-size: 15px;
+}
+
+/* CARD HOVER */
+.card:hover {
+    transform: translateY(-9px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.13);
+    border-color: #208d89;
+}
+
+/* HAFTALIK JADVAL */
+#schedule {
+    max-width: 1320px;
+    margin: 45px auto 0;
+}
+
+#schedule h2 {
+    font-size: 28px;
+    margin-bottom: 28px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 18px;
+}
+
+/* JADVAL SARLAVHASI */
+th {
+    background-color: #208d89;
+    color: white;
+    text-align: left;
+    padding: 17px 15px;
+    border: 1px solid #d1d9d6;
+}
+
+/* JADVAL KATAKLARI */
+td {
+    padding: 17px 15px;
+    border: 1px solid #d1d9d6;
+}
+
+/* ODDIY HOLAT */
+#schedule table tr {
+    background-color: white;
+    transition: background-color 0.3s ease;
+}
+
+/* KURSOR BORGANDA YASHIL */
+#schedule table tr:not(:first-child):hover {
+    background-color: #dff0ec;
+}
+
+#schedule table tr:not(:first-child):hover td {
+    background-color: #dff0ec;
+}
+
+/* MAQSADLARIM */
+#schedule h3 {
+    font-size: 22px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+}
+
+#schedule ol {
+    padding-left: 30px;
+}
+
+#schedule ol li {
+    font-size: 18px;
+    line-height: 1.8;
+    transition: all 0.3s ease;
+}
+
+#schedule ol li:hover {
+    color: #208d89;
+    transform: translateX(6px);
+}
